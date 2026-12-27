@@ -1,0 +1,12 @@
+materials:
+  hull-white:
+    color: "#e8e8ec"
+    metallic: 0.1
+    roughness: 0.4
+  steel:
+    color: "#5a5f66"
+    metallic: 0.9
+    roughness: 0.35
+  concrete:
+    color: "#6b6f72"
+    roughness: 0.9

@@ -1,0 +1,12 @@
+outputs:
+  - id: previz
+    kind: sequence
+    engine: BLENDER_WORKBENCH
+    resolution: [1280, 720]
+  - id: final
+    kind: movie
+    engine: CYCLES
+    resolution: [1920, 1080]
+    samples: 256
+    denoise: true
+    clip: true

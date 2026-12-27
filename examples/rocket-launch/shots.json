@@ -1,0 +1,8 @@
+{
+  "shots": [
+    { "id": "shot-01", "scene": "01-countdown", "camera": "cam-wide",
+      "frames": [1, 48], "transition_in": "cut" },
+    { "id": "shot-02", "scene": "02-liftoff", "camera": "cam-chase",
+      "frames": [48, 120], "transition_in": "dissolve", "duration": 12 }
+  ]
+}

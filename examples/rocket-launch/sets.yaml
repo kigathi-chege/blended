@@ -1,0 +1,7 @@
+sets:
+  - id: launch-pad
+    name: "Launch Pad"
+    description: "Concrete apron, floodlights, service tower"
+    props:
+      - { mesh: floodlight-tower, at: [-30, -20, 0], rot_z: 15 }
+      - { mesh: service-tower, at: [10, -8, 0] }

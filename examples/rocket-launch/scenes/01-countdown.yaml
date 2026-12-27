@@ -1,0 +1,29 @@
+id: 01-countdown
+name: "Countdown"
+set: launch-pad
+frame_range: [1, 48]
+
+cast:
+  - { character: nova, at: [-6, 4, 0], rot_z: 115 }
+
+objects:
+  - id: rocket-body
+    ref: rocket            # instantiates the character profile's mesh
+    at: [0, 0, 0]
+
+cameras:
+  - id: cam-wide
+    type: PERSP
+    at: [-18, -14, 5]
+    target: [0, 0, 6]
+    lens: 28
+
+lights:
+  - { type: SUN, energy: 1.5, rot: [-55, 0, 25], color: "#cfd8ff" }
+  - { type: AREA, energy: 400, at: [-10, -6, 8], target: [0, 0, 4], size: 6 }
+
+animation:
+  # rocket sits on the pad; a slow push-in builds tension
+  - { object: cam-wide, channel: keyframes,
+      keys: [[1, {at: [-18,-14,5], target: [0,0,6]}],
+             [48, {at: [-14,-10,4], target: [0,0,8]}]] }

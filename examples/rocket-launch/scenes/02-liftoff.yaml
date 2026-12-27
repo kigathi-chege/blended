@@ -1,0 +1,37 @@
+id: 02-liftoff
+name: "Liftoff"
+set: launch-pad
+frame_range: [48, 120]
+
+cast:
+  - { character: nova, at: [-10, 6, 0], rot_z: 140 }
+
+objects:
+  - id: rocket-body
+    ref: rocket
+    at: [0, 0, 0]
+  - id: launch-smoke
+    mesh: { primitive: ico_sphere, params: { radius: 6 } }
+    material: concrete
+    at: [0, 0, 1]
+
+cameras:
+  - id: cam-chase
+    type: PERSP
+    keyframes:
+      - { frame: 48,  at: [-16, -12, 4], target: [0, 0, 4] }
+      - { frame: 120, at: [-6, -5, 10],   target: [0, 0, 40] }
+    lens: 35
+
+lights:
+  - { type: SUN, energy: 2.0, rot: [-60, 0, 20], color: "#ffd9a0" }
+  - { type: POINT, energy: 1200, at: [0, 0, 8], color: "#ff8830" }
+
+animation:
+  - { object: rocket-body, channel: location,
+      keys: [[48, [0,0,0]], [120, [0,0,55]]] }
+  - { object: launch-smoke, channel: scale,
+      keys: [[48, [1,1,1]], [80, [3,3,1.5]], [120, [8,8,0.4]]] }
+  - { object: cam-chase, channel: keyframes,
+      keys: [[48, {at: [-16,-12,4], target: [0,0,4]}],
+             [120, {at: [-6,-5,10], target: [0,0,40]}]] }

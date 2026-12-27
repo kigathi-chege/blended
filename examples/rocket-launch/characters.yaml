@@ -1,0 +1,24 @@
+characters:
+  - id: nova
+    name: "Nova"
+    description: "Pilot, late 20s, flight suit"
+    backend: mpfb2
+    params:
+      gender: female
+      age: 0.28
+      muscle: 0.45
+      weight: 0.5
+      height: 0.55
+      ethnicity: "mixed"
+      outfit: flight-suit
+    rig: rigify
+    voice: null
+
+  - id: rocket
+    name: "Rocket"
+    description: "Launch vehicle"
+    backend: mesh
+    mesh:
+      primitive: cylinder
+      params: { radius: 1.2, depth: 24 }
+    material: hull-white

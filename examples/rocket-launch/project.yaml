@@ -1,0 +1,16 @@
+id: rocket-launch
+name: "Rocket Launch"
+fps: 24
+resolution: [1920, 1080]
+frame_range: [1, 120]
+units: meters
+renderer:
+  engine: BLENDER_EEVEE_NEXT
+  samples: 64
+  denoise: true
+world:
+  background: "#0b1026"
+  hdri: null
+post:
+  format: FFMPEG_VIDEO
+  codec: FFMPEG_VIDEO_H264
